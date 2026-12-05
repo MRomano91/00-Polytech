@@ -1,0 +1,43 @@
+#pragma once
+
+#include "census.hpp"
+#include "drawing.hpp"
+
+#include <string>
+
+// THE RULE OF ZERO.
+//
+// A motif is a name and a drawing. It owns nothing that a raw pointer, a file
+// handle or a lock would make it responsible for: every one of its members
+// already knows how to copy itself, move itself and destroy itself.
+//
+// So it declares none of the five. Not the destructor, not the copy, not the
+// move. The compiler writes all of them, each one calling the matching
+// operation on each member in turn -- which is exactly what a hand-written
+// version would have done, and cannot get out of step with the members.
+//
+// The default constructor is the exception, and the reason is the two-argument
+// one below: a constructor written by hand removes the generated default, and
+// = default puts it back. It suppresses nothing.
+//
+// The census member is there to make that visible: every generated operation
+// of motif goes through the matching one of census, and gets counted.
+//
+// Part 2 declares one of the six, and measures what the other five become.
+
+class motif
+{
+  public:
+    motif() = default;
+    motif(std::string name, drawing art);
+
+    std::string const& name() const;
+
+    drawing const& art() const;
+    drawing&       art();
+
+  private:
+    std::string name_;
+    drawing     art_;
+    census      log_;
+};
