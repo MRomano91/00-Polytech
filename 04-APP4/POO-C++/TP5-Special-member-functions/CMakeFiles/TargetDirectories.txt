@@ -1,0 +1,6 @@
+C:/Users/Roman/00-Files/00-Polyech/04-APP4/POO-C++/TP5-Special-member-functions/CMakeFiles/drawing.dir
+C:/Users/Roman/00-Files/00-Polyech/04-APP4/POO-C++/TP5-Special-member-functions/CMakeFiles/demo.dir
+C:/Users/Roman/00-Files/00-Polyech/04-APP4/POO-C++/TP5-Special-member-functions/CMakeFiles/tests.dir
+C:/Users/Roman/00-Files/00-Polyech/04-APP4/POO-C++/TP5-Special-member-functions/CMakeFiles/test.dir
+C:/Users/Roman/00-Files/00-Polyech/04-APP4/POO-C++/TP5-Special-member-functions/CMakeFiles/edit_cache.dir
+C:/Users/Roman/00-Files/00-Polyech/04-APP4/POO-C++/TP5-Special-member-functions/CMakeFiles/rebuild_cache.dir

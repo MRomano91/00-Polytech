@@ -1,4 +1,4 @@
 cmake -S . -B build
 cmake --build build
-./build/TP5-Special-member-functions
+./build/Debug/output
 ctest --test-dir build
