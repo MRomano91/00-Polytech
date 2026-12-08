@@ -93,9 +93,13 @@ static void run()
 
   // quilt.push_back(std::move(middle));
   
-  // 3.1
+  //3.3
+  //outputs : 
+  // filling the quilt: built 0, copied 49, moved 176, copy= 0, move= 0, destroyed 176 and 343 shapes cloned for 49 cells
+  // drawn 343 shapes over 49 cells
   quilt.reserve(SIDE * SIDE);
 
+  // 3.1
   for (int i = 0; i < SIDE; i = i + 1)
   {
     for (int j = 0; j < SIDE; j = j + 1)

@@ -37,8 +37,26 @@ class motif
     // motif(motif const&) = default;
     
     // 2.4
-    // motif(motif&&) = default;
+    // motif(motif&&) = default;*
 
+    // 4.1
+    // ~motif() = default;
+    // motif(motif const&) = default;
+    // motif(motif&&) = default;
+    // motif& operator=(motif const&) = default;
+    // motif& operator=(motif&&) = default;
+
+    //outputs : 
+    // filling the quilt: built 0, copied 49, moved 49, copy= 0, move= 0, destroyed 49 and 343 shapes cloned for 49 cells
+    // drawn 343 shapes over 49 cells
+
+    // Réponse : 
+    // "drawing" ne suit pas la règle de zéro, car ses formes sont stockés dans des "unique_ptr" : 
+    // il faut définir la copie pour cloner les formes et le déplacement pour transférer leur propriété. 
+    // Cependant, "motif" peut déléguer ces opérations à ses membres avec "= default", sans écrire 
+    // leur logique lui-même. Mais déclarer ces fonctions avec "= default" signifie que "motif"
+    // n'applique pas complètement la règle de zéro.
+    
 
     std::string const& name() const;
 

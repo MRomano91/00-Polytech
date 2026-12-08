@@ -35,6 +35,8 @@ int main()
     // --------------------------------- Partie 1 ---------------------------------
     //1.2
     {
+      std::cout << "\n\n===========   1.2   ===========\n\n";
+      
       census::reset();
 
       census first;
@@ -53,6 +55,7 @@ int main()
       check(census::move_assigned() == 1, "First is assigned from Third : move_assigned = 1");
 
       check(census::destroyed() == 0, "0 object destroyed while the block exit");
+      std::cout << "\n\n===============================";
     }
     // 3 objects has been cronstruted and the 3 authers has been assinged, 
     // so 3 objects should be destroyed after the exit of the block
@@ -62,6 +65,8 @@ int main()
     // --------------------------------- Partie 2 ---------------------------------
     // 2.1
     {
+      std::cout << "\n\n=========== 2.1 a) ============\n\n";
+      
       census::reset();
       shape::forget_clones();
 
@@ -89,6 +94,7 @@ int main()
       std::cout << "Moved motif art size: " << moved.art().size() << std::endl;
       std::cout << "Moved-from motif art size: " << copy.art().size() << std::endl;
       check(copy.art().size() == 0, "The moved-from motif shoud have 0 shape");
+      std::cout << "\n\n===============================";
     }
 
     // 2.2
@@ -136,6 +142,8 @@ int main()
 
     // 2.1
     {
+      std::cout << "\n\n=========== 2.1 b) ============\n\n";
+      
       census::reset();
       int const clones_before = shape::cloned();
 
@@ -156,6 +164,7 @@ int main()
       std::cout << "Shape cloned after move: " << shape::cloned() << std::endl;
       check(census::move_assigned() == 1, "Move_assigned sould be 1 now");
       check(shape::cloned() == clones_before + 2, "Cloned sould still be 4");
+      std::cout << "\n\n===============================";
     }
 
     // 2.2
@@ -204,8 +213,33 @@ int main()
     // - l'affectateur par déplacement
     // - le destructeur
 
+    // 3.3
+    {
+      std::cout << "\n\n===========   3.3   ===========\n\n";
+      census::reset();
+      shape::forget_clones();
 
-    // builds the drawing those of 2.1 and 3.3 start from.
+      std::vector<motif> motifs;
+      for (int i = 0; i < 8; ++i)
+      {
+        motifs.push_back(motif("Motif " + std::to_string(i), two_shapes()));
+      }
+      std::cout << "Census copied: " << census::copied() << std::endl;
+      std::cout << "Census moved: " << census::moved() << std::endl;
+      std::cout << "Shape cloned: " << shape::cloned() << std::endl;
+      check(census::copied() == 0, "Copy should be 0");
+      check(census::moved() > 0, "Move should not be  0");
+      check(shape::cloned() == 0, "Clone should be 0");
+      std::cout << "\n\n===============================" << std::endl;
+    }
+    // 4.2
+    // circle one{point{0.0, 0.0}, 1.0};
+    // circle moved = std::move(one);
+    
+    // Compiling Errors :
+    // - error C2280: 'circle::circle(const circle &)' : tentative de référencement d'une fonction supprimée builds
+    
+    // the drawing those of 2.1 and 3.3 start from.
     motif const first("one", two_shapes());
     check(first.art().size() == 2, "the sample motif holds two shapes");
   }
