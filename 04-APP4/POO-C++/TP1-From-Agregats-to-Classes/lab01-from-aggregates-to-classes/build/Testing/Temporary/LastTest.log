@@ -1,0 +1,20 @@
+Start testing: Nov 18 10:48 Paris, Madrid
+----------------------------------------------------------
+1/1 Testing: color
+1/1 Test: color
+Command: "C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/Debug/tests.exe"
+Directory: C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build
+"color" start time: Nov 18 10:48 Paris, Madrid
+Output:
+----------------------------------------------------------
+FAILED: Test out-of-range color
+FAILED: Test out-of-range color
+<end of output>
+Test time =  10.49 sec
+----------------------------------------------------------
+Test Failed.
+"color" end time: Nov 18 10:48 Paris, Madrid
+"color" time elapsed: 00:00:10
+----------------------------------------------------------
+
+End testing: Nov 18 10:48 Paris, Madrid

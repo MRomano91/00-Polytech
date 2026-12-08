@@ -1,0 +1,10 @@
+^C:\USERS\ROMAN\DOCUMENTS\POLYTECH\INFO\C++\APP4-POO\TP4-COPY-ET-DEPLACEMENT\LAB04-COPY-AND-MOVE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move -BC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build-asan --check-stamp-file C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build-asan/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,6 @@
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/CMakeFiles/drawing.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/CMakeFiles/demo.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/CMakeFiles/tests.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/CMakeFiles/ZERO_CHECK.dir

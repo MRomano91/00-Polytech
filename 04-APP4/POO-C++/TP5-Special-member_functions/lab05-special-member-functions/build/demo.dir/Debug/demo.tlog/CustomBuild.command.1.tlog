@@ -1,0 +1,10 @@
+^C:\USERS\ROMAN\DOCUMENTS\POLYTECH\INFO\C++\APP4-POO\TP5-SPECIAL-MEMBER_FUNCTIONS\LAB05-SPECIAL-MEMBER-FUNCTIONS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions -BC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build --check-stamp-file C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

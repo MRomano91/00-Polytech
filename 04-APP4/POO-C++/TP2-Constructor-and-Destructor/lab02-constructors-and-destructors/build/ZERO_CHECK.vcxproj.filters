@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP2-Constructor-and-Destructor\lab02-constructors-and-destructors\build\CMakeFiles\fdc1c7303e025413f6b16d10b4ab1501\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{AAAD4BC7-07BF-3396-93E6-1255DF8906CF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

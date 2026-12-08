@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP4-Copy-et-deplacement\lab04-copy-and-move\build-asan\CMakeFiles\787e13ef79fcca1f03c19fa0eff056be\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B10471E4-6D64-3844-80F2-00A90FC50ED0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

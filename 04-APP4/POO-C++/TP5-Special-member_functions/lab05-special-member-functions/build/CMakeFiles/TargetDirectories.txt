@@ -1,0 +1,6 @@
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/drawing.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/demo.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/tests.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP5-Special-member_functions/lab05-special-member-functions/build/CMakeFiles/ZERO_CHECK.dir

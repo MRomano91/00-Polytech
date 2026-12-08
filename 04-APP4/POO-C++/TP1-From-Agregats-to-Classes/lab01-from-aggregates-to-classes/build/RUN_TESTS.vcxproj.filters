@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP1-From-Agregats-to-Classes\lab01-from-aggregates-to-classes\build\CMakeFiles\1848810990e11a6d95c590d633501ebd\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7CA1713F-73AC-3F9B-A13A-3D10EFB1F3F8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

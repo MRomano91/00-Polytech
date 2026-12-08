@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP3-Polymorphism\Correction-TP3\lab03-inheritance-and-polymorphism\build\CMakeFiles\5bf6a52d9df60351c54abdafe298c50a\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{41A7AAD4-EA2C-3914-99CC-4333CA6B5267}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

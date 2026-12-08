@@ -1,0 +1,10 @@
+^C:\USERS\ROMAN\DOCUMENTS\POLYTECH\INFO\C++\APP4-POO\TP3-POLYMORPHISM\CORRECTION-TP3\LAB03-INHERITANCE-AND-POLYMORPHISM\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP3-Polymorphism/Correction-TP3/lab03-inheritance-and-polymorphism -BC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP3-Polymorphism/Correction-TP3/lab03-inheritance-and-polymorphism/build --check-stamp-file C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP3-Polymorphism/Correction-TP3/lab03-inheritance-and-polymorphism/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

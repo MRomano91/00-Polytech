@@ -1,0 +1,749 @@
+Exercice 2 :
+En changeant N, le défaut de cache change aussi : plus N est petit plus le défaut de cache augmente.
+
+Exercice 3 :
+
+N = 64
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate
+
+4096           16             1              256            64             0.5
+4096           16             2              128            64             0.5
+4096           16             4              64             64             0.5
+4096           32             1              128            64             0.257812
+4096           32             2              64             64             0.257812
+4096           32             4              32             64             0.257812
+4096           64             1              64             64             0.132812
+4096           64             2              32             64             0.132812
+4096           64             4              16             64             0.132812
+8192           16             1              512            64             0.5
+8192           16             2              256            64             0.5
+8192           16             4              128            64             0.5
+8192           32             1              256            64             0.257812
+8192           32             2              128            64             0.257812
+8192           32             4              64             64             0.257812
+8192           64             1              128            64             0.132812
+8192           64             2              64             64             0.132812
+8192           64             4              32             64             0.132812
+16384          16             1              1024           64             0.5
+16384          16             2              512            64             0.5
+16384          16             4              256            64             0.5
+16384          32             1              512            64             0.257812
+16384          32             2              256            64             0.257812
+16384          32             4              128            64             0.257812
+16384          64             1              256            64             0.132812
+16384          64             2              128            64             0.132812
+16384          64             4              64             64             0.132812
+
+
+
+
+N = 512
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate
+
+4096           16             1              256            512            1
+4096           16             2              128            512            0.5
+4096           16             4              64             512            0.5
+4096           32             1              128            512            0.999023
+4096           32             2              64             512            0.251953
+4096           32             4              32             512            0.251953
+4096           64             1              64             512            0.999023
+4096           64             2              32             512            0.126953
+4096           64             4              16             512            0.126953
+8192           16             1              512            512            0.5
+8192           16             2              256            512            0.5
+8192           16             4              128            512            0.5
+8192           32             1              256            512            0.250977
+8192           32             2              128            512            0.250977
+8192           32             4              64             512            0.250977
+8192           64             1              128            512            0.125977
+8192           64             2              64             512            0.125977
+8192           64             4              32             512            0.125977
+16384          16             1              1024           512            0.5
+16384          16             2              512            512            0.5
+16384          16             4              256            512            0.5
+16384          32             1              512            512            0.250977
+16384          32             2              256            512            0.250977
+16384          32             4              128            512            0.250977
+16384          64             1              256            512            0.125977
+16384          64             2              128            512            0.125977
+16384          64             4              64             512            0.125977
+
+
+
+
+N = 1000
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate
+
+4096           16             1              256            1000           0.5
+4096           16             2              128            1000           0.5
+4096           16             4              64             1000           0.5
+4096           32             1              128            1000           0.251
+4096           32             2              64             1000           0.251
+4096           32             4              32             1000           0.251
+4096           64             1              64             1000           0.126
+4096           64             2              32             1000           0.126
+4096           64             4              16             1000           0.126
+8192           16             1              512            1000           0.5
+8192           16             2              256            1000           0.5
+8192           16             4              128            1000           0.5
+8192           32             1              256            1000           0.2505
+8192           32             2              128            1000           0.251
+8192           32             4              64             1000           0.251
+8192           64             1              128            1000           0.1255
+8192           64             2              64             1000           0.126
+8192           64             4              32             1000           0.126
+16384          16             1              1024           1000           0.5
+16384          16             2              512            1000           0.5
+16384          16             4              256            1000           0.5
+16384          32             1              512            1000           0.2505
+16384          32             2              256            1000           0.2505
+16384          32             4              128            1000           0.2505
+16384          64             1              256            1000           0.1255
+16384          64             2              128            1000           0.1255
+16384          64             4              64             1000           0.1255
+
+
+
+
+
+N = 1024
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate
+
+4096           16             1              256            1024           1
+4096           16             2              128            1024           0.5
+4096           16             4              64             1024           0.5
+4096           32             1              128            1024           1
+4096           32             2              64             1024           0.250977
+4096           32             4              32             1024           0.250977
+4096           64             1              64             1024           1
+4096           64             2              32             1024           0.125977
+4096           64             4              16             1024           0.125977
+8192           16             1              512            1024           1
+8192           16             2              256            1024           0.5
+8192           16             4              128            1024           0.5
+8192           32             1              256            1024           0.999512
+8192           32             2              128            1024           0.250977
+8192           32             4              64             1024           0.250977
+8192           64             1              128            1024           0.999512
+8192           64             2              64             1024           0.125977
+8192           64             4              32             1024           0.125977
+16384          16             1              1024           1024           0.5
+16384          16             2              512            1024           0.5
+16384          16             4              256            1024           0.5
+16384          32             1              512            1024           0.250488
+16384          32             2              256            1024           0.250488
+16384          32             4              128            1024           0.250488
+16384          64             1              256            1024           0.125488
+16384          64             2              128            1024           0.125488
+16384          64             4              64             1024           0.125488
+
+
+
+
+
+N = 2048
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate
+
+4096           16             1              256            2048           1
+4096           16             2              128            2048           0.5
+4096           16             4              64             2048           0.5
+4096           32             1              128            2048           1
+4096           32             2              64             2048           0.250488
+4096           32             4              32             2048           0.250488
+4096           64             1              64             2048           1
+4096           64             2              32             2048           0.125488
+4096           64             4              16             2048           0.125488
+8192           16             1              512            2048           1
+8192           16             2              256            2048           0.5
+8192           16             4              128            2048           0.5
+8192           32             1              256            2048           1
+8192           32             2              128            2048           0.250488
+8192           32             4              64             2048           0.250488
+8192           64             1              128            2048           1
+8192           64             2              64             2048           0.125488
+8192           64             4              32             2048           0.125488
+16384          16             1              1024           2048           1
+16384          16             2              512            2048           0.5
+16384          16             4              256            2048           0.5
+16384          32             1              512            2048           0.999756
+16384          32             2              256            2048           0.250488
+16384          32             4              128            2048           0.250488
+16384          64             1              256            2048           0.999756
+16384          64             2              128            2048           0.125488
+16384          64             4              64             2048           0.125488
+
+Exercie 4 :
+
+
+N = 64 
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      
+
+4096           16             1              256            64             0.34593        
+4096           16             2              128            64             0.255814       
+4096           16             4              64             64             0.255814       
+4096           32             1              128            64             0.236313       
+4096           32             2              64             64             0.128028       
+4096           32             4              32             64             0.128028       
+4096           64             1              64             64             0.18108        
+4096           64             2              32             64             0.0640746      
+4096           64             4              16             64             0.0640746      
+8192           16             1              512            64             0.298934       
+8192           16             2              256            64             0.255814       
+8192           16             4              128            64             0.255814       
+8192           32             1              256            64             0.18108        
+8192           32             2              128            64             0.128028       
+8192           32             4              64             64             0.128028       
+8192           64             1              128            64             0.121972       
+8192           64             2              64             64             0.0640746      
+8192           64             4              32             64             0.0640746      
+16384          16             1              1024           64             0.275436       
+16384          16             2              512            64             0.255814       
+16384          16             4              256            64             0.255814       
+16384          32             1              512            64             0.153464       
+16384          32             2              256            64             0.128028       
+16384          32             4              128            64             0.128028       
+16384          64             1              256            64             0.0924176      
+16384          64             2              128            64             0.0640746      
+16384          64             4              64             64             0.0640746 
+
+
+
+
+N = 100
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      
+
+4096           16             1              256            100            0.301443       
+4096           16             2              128            100            0.253731       
+4096           16             4              64             100            0.253731       
+4096           32             1              128            100            0.152289       
+4096           32             2              64             100            0.126915       
+4096           32             4              32             100            0.126915       
+4096           64             1              64             100            0.0864179      
+4096           64             2              32             100            0.0634826      
+4096           64             4              16             100            0.0634826      
+8192           16             1              512            100            0.276368       
+8192           16             2              256            100            0.253731       
+8192           16             4              128            100            0.253731       
+8192           32             1              256            100            0.139005       
+8192           32             2              128            100            0.126915       
+8192           32             4              64             100            0.126915       
+8192           64             1              128            100            0.0753234      
+8192           64             2              64             100            0.0634826      
+8192           64             4              32             100            0.0634826      
+16384          16             1              1024           100            0.263831       
+16384          16             2              512            100            0.253731       
+16384          16             4              256            100            0.253731       
+16384          32             1              512            100            0.132289       
+16384          32             2              256            100            0.126915       
+16384          32             4              128            100            0.126915       
+16384          64             1              256            100            0.0715423      
+16384          64             2              128            100            0.0634826      
+16384          64             4              64             100            0.0634826      
+
+
+
+
+N = 512
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      
+
+4096           16             1              256            512            1              
+4096           16             2              128            512            0.500488       
+4096           16             4              64             512            0.500488       
+4096           32             1              128            512            0.999994       
+4096           32             2              64             512            0.251715       
+4096           32             4              32             512            0.251705       
+4096           64             1              64             512            0.999987       
+4096           64             2              32             512            0.126837       
+4096           64             4              16             512            0.12682        
+8192           16             1              512            512            0.625366       
+8192           16             2              256            512            0.252193       
+8192           16             4              128            512            0.253167       
+8192           32             1              256            512            0.563171       
+8192           32             2              128            512            0.129013       
+8192           32             4              64             512            0.130938       
+8192           64             1              128            512            0.531825       
+8192           64             2              64             512            0.0664367      
+8192           64             4              32             512            0.0683384      
+16384          16             1              1024           512            0.437805       
+16384          16             2              512            512            0.250732       
+16384          16             4              256            512            0.250732       
+16384          32             1              512            512            0.344144       
+16384          32             2              256            512            0.125368       
+16384          32             4              128            512            0.125368       
+16384          64             1              256            512            0.297191       
+16384          64             2              128            512            0.0626848      
+16384          64             4              64             512            0.0626848
+
+
+
+
+N = 1024
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      
+
+4096           16             1              256            1024           1              
+4096           16             2              128            1024           0.500244       
+4096           16             4              64             1024           0.500244       
+4096           32             1              128            1024           0.999999       
+4096           32             2              64             1024           0.25086        
+4096           32             4              32             1024           0.250854       
+4096           64             1              64             1024           0.999997       
+4096           64             2              32             1024           0.125925       
+4096           64             4              16             1024           0.125913       
+8192           16             1              512            1024           1              
+8192           16             2              256            1024           0.500244       
+8192           16             4              128            1024           0.500244       
+8192           32             1              256            1024           0.999999       
+8192           32             2              128            1024           0.250856       
+8192           32             4              64             1024           0.250854       
+8192           64             1              128            1024           0.999997       
+8192           64             2              64             1024           0.125917       
+8192           64             4              32             1024           0.125913       
+16384          16             1              1024           1024           0.625183       
+16384          16             2              512            1024           0.251098       
+16384          16             4              256            1024           0.251585       
+16384          32             1              512            1024           0.562836       
+16384          32             2              256            1024           0.12701        
+16384          32             4              128            1024           0.12798        
+16384          64             1              256            1024           0.531539       
+16384          64             2              128            1024           0.064476       
+16384          64             4              64             1024           0.0654397
+
+Exercice 5 :
+
+N = 16 
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      Miss/(N*N*N)   
+
+4096           16             1              256            16             0.0890151      0.183594       
+4096           16             2              128            16             0.111624       0.230225       
+4096           16             4              64             16             0.0454545      0.09375        
+4096           32             1              128            16             0.0759943      0.156738       
+4096           32             2              64             16             0.096946       0.199951       
+4096           32             4              32             16             0.0233191      0.0480957      
+4096           64             1              64             16             0.0693655      0.143066       
+4096           64             2              32             16             0.0862926      0.177979       
+4096           64             4              16             16             0.0119555      0.0246582      
+8192           16             1              512            16             0.0454545      0.09375        
+8192           16             2              256            16             0.0454545      0.09375        
+8192           16             4              128            16             0.0454545      0.09375        
+8192           32             1              256            16             0.0228456      0.0471191      
+8192           32             2              128            16             0.0228456      0.0471191      
+8192           32             4              64             16             0.0228456      0.0471191      
+8192           64             1              128            16             0.011482       0.0236816      
+8192           64             2              64             16             0.011482       0.0236816      
+8192           64             4              32             16             0.011482       0.0236816      
+16384          16             1              1024           16             0.0454545      0.09375        
+16384          16             2              512            16             0.0454545      0.09375        
+16384          16             4              256            16             0.0454545      0.09375        
+16384          32             1              512            16             0.0228456      0.0471191      
+16384          32             2              256            16             0.0228456      0.0471191      
+16384          32             4              128            16             0.0228456      0.0471191      
+16384          64             1              256            16             0.011482       0.0236816      
+16384          64             2              128            16             0.011482       0.0236816      
+16384          64             4              64             16             0.011482       0.0236816    
+
+
+
+
+N = 64
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      Miss/(N*N*N)   
+
+4096           16             1              256            64             0.519925       1.04797        
+4096           16             2              128            64             0.518804       1.04572        
+4096           16             4              64             64             0.518593       1.04529        
+4096           32             1              128            64             0.518485       1.04507        
+4096           32             2              64             64             0.515441       1.03894        
+4096           32             4              32             64             0.515262       1.03857        
+4096           64             1              64             64             0.520877       1.04989        
+4096           64             2              32             64             0.514079       1.03619        
+4096           64             4              16             64             0.51405        1.03613        
+8192           16             1              512            64             0.519198       1.04651        
+8192           16             2              256            64             0.518335       1.04477        
+8192           16             4              128            64             0.517866       1.04382        
+8192           32             1              256            64             0.516933       1.04194        
+8192           32             2              128            64             0.515184       1.03842        
+8192           32             4              64             64             0.514929       1.0379         
+8192           64             1              128            64             0.517478       1.04304        
+8192           64             2              64             64             0.513958       1.03595        
+8192           64             4              32             64             0.513808       1.03564        
+16384          16             1              1024           64             0.518471       1.04504        
+16384          16             2              512            64             0.517374       1.04283        
+16384          16             4              256            64             0.516412       1.04089        
+16384          32             1              512            64             0.515862       1.03978        
+16384          32             2              256            64             0.514692       1.03743        
+16384          32             4              128            64             0.514202       1.03644        
+16384          64             1              256            64             0.515574       1.0392         
+16384          64             2              128            64             0.513708       1.03544        
+16384          64             4              64             64             0.51346        1.03494     
+
+
+
+
+
+N = 100
+
+TOTAL_SIZE     LINE_SIZE      LINES_PER_SET  NUM_SETS       N              Miss rate      Miss/(N*N*N)   
+
+4096           16             1              256            100            0.403271       0.810575       
+4096           16             2              128            100            0.375385       0.754524       
+4096           16             4              64             100            0.301051       0.605112       
+4096           32             1              128            100            0.302774       0.608575       
+4096           32             2              64             100            0.311681       0.626479       
+4096           32             4              32             100            0.20504        0.412131       
+4096           64             1              64             100            0.491503       0.987921       
+4096           64             2              32             100            0.554883       1.11531        
+4096           64             4              16             100            0.5696         1.1449         
+8192           16             1              512            100            0.326077       0.655415       
+8192           16             2              256            100            0.257574       0.517724       
+8192           16             4              128            100            0.253731       0.51           
+8192           32             1              256            100            0.212155       0.426432       
+8192           32             2              128            100            0.13831        0.278003       
+8192           32             4              64             100            0.126965       0.2552         
+8192           64             1              128            100            0.401089       0.806188       
+8192           64             2              64             100            0.182576       0.366978       
+8192           64             4              32             100            0.12753        0.256335       
+16384          16             1              1024           100            0.289904       0.582708       
+16384          16             2              512            100            0.253731       0.51           
+16384          16             4              256            100            0.253731       0.51           
+16384          32             1              512            100            0.169558       0.340812       
+16384          32             2              256            100            0.129693       0.260682       
+16384          32             4              128            100            0.126965       0.2552         
+16384          64             1              256            100            0.374338       0.75242        
+16384          64             2              128            100            0.11748        0.236135       
+16384          64             4              64             100            0.0636687      0.127974    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pour briller lors de la restitution de ce TP, votre enseignant n'attend pas juste que vous lisiez les chiffres bruts de Godbolt. Il veut que vous fassiez le lien entre la **structure de vos boucles en C++** et l'**organisation matérielle du cache** (Taille, Ligne, Associativité).
+
+Voici, exercice par exercice, la grille d'analyse détaillée et les arguments techniques exacts que vous devez utiliser pour répondre.
+
+---
+
+## Exercice 3 : Le Produit Scalaire (`exo3.cpp`)
+
+Dans cet exercice, vous manipulez deux vecteurs `x` et `y` de taille $N$ alloués de manière contiguë en mémoire.
+
+```cpp
+for (int i = 0; i < N; ++i) {
+    cache.access(&x[i]);
+    cache.access(&y[i]);
+}
+
+```
+
+### Ce qu'il faut dire sur les résultats :
+
+* 
+**L'effet de la taille de ligne (`LINE_SIZE`) :** Vous devez faire remarquer que lorsque `LINE_SIZE` augmente (de 16 à 64 octets), le taux d'échec global diminue fortement.
+
+
+* *L'explication technique :* Un `double` fait 8 octets. Avec une ligne de 16 octets, on charge 2 `double` d'un coup (1 échec, puis 1 succès). Avec une ligne de 64 octets, on en charge 8 d'un coup (1 échec, puis 7 succès). C'est l'exploitation parfaite de la **localité spatiale**.
+
+
+
+
+* 
+**Le piège de $N = 1024$ ou $2048$ (Caches en correspondance directe - Associativité = 1) :** Vous allez observer une explosion catastrophique du taux d'échec (proche de 100%) pour ces valeurs de $N$ spécifiques sur les caches ayant `LINES_PER_SET = 1`.
+
+
+* *L'explication technique :* Comme `x` et `y` sont alloués l'un après l'autre, la distance en mémoire entre `x[i]` et `y[i]` est exactement de $N \times 8$ octets. Si $N = 1024$, l'écart est de 8 Ko. Si votre cache fait 4 Ko ou 8 Ko, `x[i]` et `y[i]` vont avoir **exactement le même index de cache** (ils se projettent sur le même ensemble). `x[i]` va éjecter `y[i]`, qui va ré-éjecter `x[i]` à l'itération suivante. C'est un **conflit d'interférence (ping-pong effect)**.
+
+
+
+
+* 
+**Le remède de l'associativité :** Montrez que dès que l'associativité passe à 2 ou 4, ce problème disparaît complètement pour $N=1024$, car l'ensemble peut accueillir simultanément la ligne de `x` et la ligne de `y`.
+
+
+
+---
+
+## Exercice 4 : Produit Matrice-Vecteur (`exo4.cpp`)
+
+Ici, on multiplie une matrice `x` (parcourue par ligne) par un vecteur `y` (relu entièrement à chaque ligne de `x`).
+
+```cpp
+for (int i = 0; i < N; ++i) {
+    for (int k = 0; k < N; ++k) {
+        cache.access(&x[i][k]); // Accès séquentiel en ligne
+        cache.access(&y[k]);    // Relit tout le vecteur y à chaque boucle 'i'
+    }
+}
+
+```
+
+### Ce qu'il faut dire sur les résultats :
+
+* **Pour les petits $N$ (ex: $N = 64$) :** Le taux d'échec est très bas.
+* 
+*L'explication technique :* Le vecteur `y` complet ($64 \times 8 \text{ octets} = 512 \text{ octets}$) ainsi qu'une bonne partie de la matrice tiennent largement dans le cache (qui fait au minimum 4 Ko). Une fois chargé au premier tour de la boucle `i`, le vecteur `y` n'est plus jamais éjecté (localité temporelle).
+
+
+
+
+* **La rupture de performance quand $N$ augmente (ex: $N = 1024$) :** Le taux d'échec augmente brutalement.
+* *L'explication technique :* À $N=1024$, le vecteur `y` prend $1024 \times 8 = 8\text{ Ko}$. La matrice `x` prend plusieurs Mo. Le cache (4 Ko à 16 Ko) est **trop petit pour contenir `y` en entier** en plus des lignes de la matrice. À chaque nouvelle ligne `i`, les données de `y` ont été éjectées par les accès à la matrice `x`. On doit recharger `y` depuis la mémoire à chaque itération. C'est un **défaut de capacité**.
+
+
+
+
+
+---
+
+## Exercice 5 : Produit de Matrices $ijk$ (`exo5.cpp`)
+
+C'est l'algorithme classique de multiplication de deux matrices $Z = X \times Y$.
+
+```cpp
+for (int i = 0; i < N; ++i)
+    for (int j = 0; j < N; ++j)
+        for (int k = 0; k < N; ++k) {
+            cache.access(&x[i][k]); // Séquentiel (Ligne) -> Très bien
+            cache.access(&y[k][j]); // Saut de ligne en ligne (Colonne) -> Horrible !
+        }
+
+```
+
+### Ce qu'il faut dire sur les résultats :
+
+* 
+**Le désastre du parcours en colonne :** Vous allez remarquer que le taux d'échec est extrêmement élevé et que le nombre de "Miss par itération" frôle des sommets dès que $N=100$.
+
+
+* *L'explication technique :* Dans la boucle interne, l'indice qui bouge est `k`. Pour la matrice `y[k][j]`, changer `k` revient à changer de ligne à chaque étape. On saute d'une ligne de la matrice à l'autre en mémoire. La localité spatiale est **nulle**. Chaque accès à `y[k][j]` provoque quasiment un défaut de cache, car la ligne chargée contient les éléments *suivants de la même ligne*, or nous, on veut l'élément de la *ligne suivante*.
+
+
+* 
+**L'inutilité de la taille de ligne :** Augmenter `LINE_SIZE` n'aide presque pas pour la matrice `y` dans cette configuration, car on n'utilise jamais les données adjacentes chargées dans la ligne.
+
+
+
+---
+
+## Exercice 6 : Produit de Matrices avec Transposition (`exo6.cpp`)
+
+Dans cet exercice, on transpose d'abord la matrice `y` dans une matrice `yt` (ce qui coûte quelques échecs au début), mais regardez la boucle de calcul principale:
+
+```cpp
+for (int k = 0; k < N; ++k) {
+    cache.access(&x[i][k]);  // Séquentiel (Ligne) -> Très bien
+    cache.access(&yt[j][k]); // Séquentiel (Ligne grâce à la transposition !) -> Excellent
+}
+
+```
+
+### Ce qu'il faut dire sur les résultats :
+
+* 
+**La chute spectaculaire du taux d'échec :** Comparez les lignes de stats entre l'Exo 5 et l'Exo 6 pour $N=100$. Le taux d'échec s'effondre dans l'exercice 6.
+
+
+* *L'explication technique :* En transposant la matrice, l'accès se fait maintenant sur `yt[j][k]`. Dans la boucle interne, c'est le deuxième indice (`k`) qui varie pour les **deux** matrices. On parcourt donc la matrice `x` ET la matrice `yt` **ligne par ligne, de manière purement séquentielle**.
+
+
+* 
+**Le retour en force de l'effet de ligne :** Ici, si vous augmentez `LINE_SIZE`, le taux de défaut chute de manière linéaire (divisé par 2 ou 4), car chaque ligne de cache chargée est pleinement rentabilisée par les itérations suivantes de `k`.
+
+
+
+---
+
+### 💡 Synthèse pour votre conclusion écrite :
+
+Pour conclure votre compte-rendu, résumez l'apprentissage du TP en une phrase :
+
+> *"L'efficacité d'un cache dépend autant de ses caractéristiques matérielles (la taille de ses lignes et son associativité pour éviter les conflits d'index) que de la structure logicielle du code (privilégier les parcours mémoires contigus en ligne pour maximiser la localité spatiale)."*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pour chacun des exercices 4, 5 et 6, voici une analyse approfondie et structurée. Vous y trouverez les mécanismes matériels exacts à décrire dans votre compte-rendu, ainsi que les explications mathématiques des adresses mémoire pour justifier vos résultats.
+
+---
+
+## Exercice 4 : Produit Matrice-Vecteur (`exo4.cpp`)
+
+Dans cet exercice, on effectue l'opération $z = X \times y$. Le code de la fonction `calc4` effectue le parcours suivant :
+
+```cpp
+for (int i = 0; i < N; ++i) {
+    for (int k = 0; k < N; ++k) {
+        cache.access(&x[i][k]); // Accès à la matrice (ligne par ligne)
+        cache.access(&y[k]);    // Accès au vecteur (relu entièrement à chaque boucle i)
+    }
+}
+
+```
+
+### 1. Analyse du comportement pour $N = 64$ ou $N = 100$ (Petites tailles)
+
+* **Ce que vous observez :** Le taux de défaut de cache reste très bas (quelques pourcents tout au plus).
+* **L'explication détaillée :**
+* **Localité spatiale sur la matrice `x` :** Les éléments `x[i][k]` sont stockés de manière contiguë. Lors de l'accès à `x[0][0]`, toute la ligne de cache est chargée. Si `LINE_SIZE = 64` octets, elle contient 8 `double`. Les 7 accès suivants (`x[0][1]` à `x[0][7]`) seront des succès (Hits).
+* **Localité temporelle sur le vecteur `y` :** Pour $N = 64$, le vecteur `y` occupe $64 \times 8 \text{ octets} = 512 \text{ octets}$. Même pour $N=100$, il occupe $800 \text{ octets}$. Comme la taille minimale du cache testée est de $4\text{ Ko}$ ($4096 \text{ octets}$), **le vecteur `y` tient entièrement dans le cache**.
+* Une fois que la première itération de la boucle externe (`i = 0`) a chargé le vecteur `y` en cache (générant quelques défauts initiaux dits *défauts obligatoires* ou de *cold start*), il y reste. Pour toutes les boucles suivantes (`i = 1` à $N-1$), l'accès à `y[k]` se fait instantanément à partir du cache.
+
+
+
+### 2. Analyse de la rupture pour $N = 512$ ou $N = 1024$ (Grandes tailles)
+
+* **Ce que vous observez :** Le taux d'échecs augmente brutalement de manière significative.
+* **L'explication détaillée :**
+* C'est un problème de **défaut de capacité**. À $N = 1024$, le vecteur `y` occupe désormais $1024 \times 8 \text{ octets} = 8\text{ Ko}$.
+* Si vous testez un cache de **4 Ko**, il est mathématiquement impossible que le vecteur `y` y réside en entier, d'autant plus que le cache doit aussi accueillir les lignes de la matrice `x`.
+* En conséquence, au cours de la boucle interne `k`, les éléments de `x[i][k]` et les nouveaux éléments de `y[k]` vont saturer le cache et appliquer la politique de remplacement LRU. Les premiers éléments de `y` (comme `y[0]`, `y[1]`) sont systématiquement éjectés du cache avant que la boucle `i` suivante ne commence. À chaque nouvelle ligne `i`, le programme est obligé de recharger le vecteur depuis la mémoire RAM.
+
+
+
+---
+
+## Exercice 5 : Produit de Matrices classique (`exo5.cpp`)
+
+L'algorithme calcule $Z = X \times Y$ selon l'ordre des boucles $ijk$ :
+
+```cpp
+for (int i = 0; i < N; ++i)
+    for (int j = 0; j < N; ++j)
+        for (int k = 0; k < N; ++k) {
+            cache.access(&x[i][k]); // Parcours en ligne
+            cache.access(&y[k][j]); // Parcours en colonne
+        }
+
+```
+
+### 1. Pourquoi le nombre d'échecs par itération est catastrophique ?
+
+* **Ce que vous observez :** Dès que $N$ augmente ($N=64, 100$), le nombre de "Miss par itération" dans la boucle interne se rapproche de $1$ (ou le taux de défaut global devient énorme).
+* **L'explication détaillée :**
+* Analysons la boucle la plus interne (sur l'indice `k`). À chaque itération, l'adresse de la matrice `x` est `&x[i][k]`. L'indice de colonne `k` varie de 1 en 1 : c'est un parcours **séquentiel en ligne**. Le cache fonctionne bien ici (localité spatiale).
+* En revanche, l'adresse de la matrice `y` est `&y[k][j]`. Ici, c'est l'indice de ligne `k` qui varie, tandis que l'indice de colonne `j` reste fixe. En mémoire, passer de `y[k][j]` à `y[k+1][j]` implique de sauter toute une ligne de la matrice, soit un bond en mémoire de **$N \times 8$ octets**.
+* **La localité spatiale est brisée :** Lorsque le cache subit un défaut sur `y[k][j]`, il charge une ligne de cache contenant `y[k][j]`, `y[k][j+1]`, `y[k][j+2]`, etc. (les éléments suivants de la *même ligne*). Hors, à l'itération suivante, le programme demande `y[k+1][j]` (l'élément de la *ligne suivante*). Les données chargées en tâche de fond ne sont donc jamais utilisées immédiatement ! Chaque accès à la matrice `y` dans la boucle interne provoque presque à coup sûr un défaut de cache.
+
+
+
+### 2. L'impact de la taille de ligne (`LINE_SIZE`) dans cette configuration
+
+* **Ce que vous observez :** Augmenter la taille des lignes de cache (de 16 à 64 octets) n'améliore presque pas les performances pour la matrice `y`.
+* **L'explication détaillée :** Étant donné qu'on avance verticalement (en colonne), charger des lignes de cache plus larges ne fait que charger plus d'éléments inutiles situés à droite de notre position. On gaspille de la bande passante mémoire sans augmenter le nombre de Hits.
+
+---
+
+## Exercice 6 : Produit de Matrices après Transposition (`exo6.cpp`)
+
+Cet exercice introduit une optimisation logicielle majeure. Avant de faire le calcul, on recopie la matrice `Y` dans une matrice transposée `yt` telle que `yt[j][k] = y[k][j]`. La boucle de calcul devient :
+
+```cpp
+for (int i = 0; i < N; ++i)
+    for (int j = 0; j < N; ++j)
+        for (int k = 0; k < N; ++k) {
+            cache.access(&x[i][k]);  // Parcours en ligne
+            cache.access(&yt[j][k]); // Parcours en ligne !
+        }
+
+```
+
+### 1. Pourquoi le taux d'échec s'effondre-t-il par rapport à l'Exo 5 ?
+
+* **Ce que vous observez :** Pour une même valeur de $N=100$ et une même configuration de cache, le taux de défaut chute de manière spectaculaire (parfois divisé par 5 ou 10).
+* **L'explication détaillée :**
+* Regardez la boucle interne sur `k`. L'adresse lue pour la matrice transposée est `&yt[j][k]`. L'indice qui varie est `k`, qui se trouve en **deuxième position** (les colonnes).
+* Désormais, les deux matrices `x` et `yt` sont parcourues **horizontalement (ligne par ligne)** en mémoire RAM.
+* On a restauré une excellente **localité spatiale**. À chaque fois qu'un échec de cache survient (par exemple sur `yt[j][0]`), la ligne de cache est remplie avec les éléments suivants (`yt[j][1]`, `yt[j][2]`, etc.). Lors des itérations suivantes de la boucle `k`, ces éléments sont déjà présents dans le cache.
+
+
+
+### 2. Le comportement face aux paramètres du cache (Taille de ligne et Associativité)
+
+* **L'effet de `LINE_SIZE` :** Contrairement à l'exercice 5, augmenter la taille de la ligne (ex: passer de 16 à 64 octets) va diviser par près de 4 le taux d'échec sur les accès aux matrices. C'est logique : une ligne de 64 octets contient 8 `double`. On fait 1 échec pour charger la ligne, puis 7 succès d'affilée.
+* **L'effet de l'Associativité (`LINES_PER_SET`) :** Lors du calcul, on accède alternativement à `x[i][k]` et `yt[j][k]`. Si par malchance, les adresses mémoire de la ligne de `x` et de la ligne de `yt` sont espacées d'un multiple exact de la taille du cache, elles vont vouloir occuper le même index de cache.
+* Avec une associativité de 1 (correspondance directe), elles vont s'éjecter mutuellement à chaque itération (conflit de mapping).
+* Avec une associativité de 2 ou 4, l'ensemble de cache possède plusieurs "voies" (slots). Il peut stocker la ligne de `x` **et** la ligne de `yt` en même temps dans le même ensemble, éliminant les conflits. Vous constaterez donc une amélioration nette des performances en augmentant l'associativité.

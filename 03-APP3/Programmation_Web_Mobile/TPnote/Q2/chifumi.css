@@ -1,0 +1,29 @@
+body{
+    background-color:indigo;
+    color:white;
+    text-align: center;
+}
+input{
+    background-color:white;
+    
+}
+.boutton{
+    color:indigo ;
+    border-radius: 20px;
+}
+div{
+    padding: 10px;
+}
+img{
+    height: 15vw ;
+    margin:15px;
+    border-radius: 20px;
+}
+img:hover{
+    scale: 50px;
+    margin:5px;
+    box-shadow:0px 0px 50px white ;
+}
+#img_actions{
+    display: inline ;
+}

@@ -1,0 +1,24 @@
+Start testing: Nov 19 09:25 Paris, Madrid
+----------------------------------------------------------
+1/1 Testing: canvas
+1/1 Test: canvas
+Command: "C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/Debug/tests.exe"
+Directory: C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build
+"canvas" start time: Nov 19 09:25 Paris, Madrid
+Output:
+----------------------------------------------------------
+Before construction: 0
+After first construction: 1
+After second construction: 2
+After first destruction: 1
+After destructions: 0
+all checks passed
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"canvas" end time: Nov 19 09:25 Paris, Madrid
+"canvas" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 19 09:25 Paris, Madrid

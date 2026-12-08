@@ -1,0 +1,48 @@
+#image_navire {
+ width:100%;
+}
+
+#image_grille {
+ width:40vw;
+}
+
+
+header {
+	padding:0px 5px;
+	border-radius:10px;
+	color:#FFFFFF;
+	font-weight:bold;
+	text-align:center;
+	background:#007F0E;
+}
+
+nav {
+	float:left;
+	width:18vw;
+	padding:5px 1vw;
+	border-radius:10px;
+	background:#E4E2E0;
+}
+
+section {
+	left:20vw;
+	width:73vw;
+	margin:10px 1vw 10px 21vw;
+	padding:5px 2vw;
+	border-radius:10px;
+	background:#E4E2E0;
+}
+
+footer {
+	margin:10px;
+	padding:0px 15px;
+	border-radius:10px;
+	color:#FFFFFF;
+	font-weight:bold;
+	background:#007F0E;
+}
+
+a:hover{
+	background:#000000;
+	color:#FFFFFF
+}

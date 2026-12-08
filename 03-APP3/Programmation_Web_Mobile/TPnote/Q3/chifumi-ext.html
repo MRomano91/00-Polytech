@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>
+            Jeu du chifumi
+        </title>
+        <meta charset="utf-8">
+		<link rel="stylesheet" type="text/css" href="chifumi.css" >
+        <script src="chifumi.js"></script>
+    </head>
+    <body>
+        <h2>Jeu : Pierre - Feuille - Ciseaux - Lézard - Spock</h2>
+        <div> Tour n/3</div>
+        <div id="img_actions">
+            <img src="rock.png" onclick="playRound('rock');"> 
+            <img src="paper.png" onclick="playRound('paper');"> 
+            <img src="scissors.png" onclick="playRound('scissors');"> 
+            <img src="lizard.png" onclick="playRound('lizard');"> 
+            <img src="spock.png" onclick="playRound('spock');">
+        </div>
+        <div id="resultat">
+            Egalité : Vous avez choisi Papier
+        </div>
+        <div>
+            Score : NOM 0 - 0 Ordinateur
+        </div>
+        </br>
+        <div>
+            <input type="button" class="boutton" value="?" id="?" onclick="aide();"/>
+        </div>
+        <div>
+            <h2>
+                Règles :
+            </h2>
+            <img src="regles.png" id="regles"/>
+            <div id="Explique">
+                Si vous et l'ordinateur faites le même signe il y a égalité.
+            </div>
+        </div>
+
+    </body>
+</html>

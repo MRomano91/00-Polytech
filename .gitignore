@@ -1,12 +1,46 @@
 # Archives
-.zip
-
-# Office Documents
-.docx
-.xls
-.pptx
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
 
 # Fichiers volumineux
+## Vidéos / audio
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+
+## Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.tiff
+*.svg
+*.ico
+*.heic
+*.odg
+
+## Binaires compilés
+*.dll
+*.exe
+*.pyd
+*.lib
+*.so
+*.o
+*.obj
+*.class
+
+## Fichiers temporaires
+*.tmp
+~*
 
 
 # Folders & fichiers de projet

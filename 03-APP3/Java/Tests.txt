@@ -1,0 +1,91 @@
+
+    // Placer sur la piste
+    public void placeOnTrack(float x, float y) {
+        onTrack = true;
+        coords[0] = x;
+        coords[1] = y;
+        System.out.println("Auto placée sur la piste en (" + x + ", " + y + ")");
+    }
+
+    public void removeFromTrack() {
+        onTrack = false;
+        occupied = false;
+        driverName = null;
+        turnedOn = false;
+        flashing = false;
+        System.out.println("Auto retirée de la piste.");
+    }
+
+    // Occuper / libérer
+    public void occupy(String driverName) {
+        if (!onTrack) {
+            System.out.println("Impossible d'occuper : l'auto n'est pas sur la piste !");
+            return;
+        }
+        this.occupied = true;
+        this.driverName = driverName;
+        System.out.println(driverName + " occupe maintenant l'auto.");
+    }
+
+    public void leave() {
+        this.occupied = false;
+        this.driverName = null;
+        this.turnedOn = false;
+        this.flashing = false;
+        System.out.println("Auto libérée.");
+    }
+
+    // Allumer / éteindre
+    public void turnOn() {
+        if (!occupied) {
+            System.out.println("Impossible d'allumer : l'auto n'est pas occupée !");
+            return;
+        }
+        turnedOn = true;
+        System.out.println("Auto allumée.");
+    }
+
+    public void turnOff() {
+        turnedOn = false;
+        flashing = false;
+        System.out.println("Auto éteinte.");
+    }
+
+    // Clignoter
+    public void startFlashing() {
+        if (!turnedOn) {
+            System.out.println("Impossible de clignoter : l'auto n'est pas allumée !");
+            return;
+        }
+        flashing = true;
+        System.out.println("Auto clignotante !");
+    }
+
+    public void stopFlashing() {
+        flashing = false;
+        System.out.println("Auto arrêtée de clignoter.");
+    }
+
+    // Afficher l'état
+    public void status() {
+        System.out.println("=== État de l'auto ===");
+        System.out.println("Sur piste : " + onTrack);
+        System.out.println("Occupée : " + occupied + (driverName != null ? " par " + driverName : ""));
+        System.out.println("Allumée : " + turnedOn);
+        System.out.println("Clignotante : " + flashing);
+        if (onTrack)
+            System.out.println("Position : (" + coords[0] + ", " + coords[1] + ")");
+        System.out.println("======================");
+    }
+
+    // Test d'utilisation
+    public static void main(String[] args) {
+        Auto a1 = new Auto();
+
+        a1.occupy("Alice");
+        a1.placeOnTrack(10.5f, 20.0f);
+        a1.occupy("Alice");
+        a1.turnOn();
+        a1.startFlashing();
+        a1.status();
+    }

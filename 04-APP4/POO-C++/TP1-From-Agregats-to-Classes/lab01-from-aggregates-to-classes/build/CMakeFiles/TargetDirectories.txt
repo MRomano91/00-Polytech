@@ -1,0 +1,6 @@
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/drawing.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/demo.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/tests.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/ZERO_CHECK.dir

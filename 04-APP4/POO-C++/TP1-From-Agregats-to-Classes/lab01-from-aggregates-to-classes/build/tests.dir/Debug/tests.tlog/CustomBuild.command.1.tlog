@@ -1,0 +1,10 @@
+^C:\USERS\ROMAN\DOCUMENTS\POLYTECH\INFO\C++\APP4-POO\TP1-FROM-AGREGATS-TO-CLASSES\LAB01-FROM-AGGREGATES-TO-CLASSES\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes -BC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build --check-stamp-file C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP1-From-Agregats-to-Classes/lab01-from-aggregates-to-classes/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

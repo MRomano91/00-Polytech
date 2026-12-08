@@ -1,0 +1,12 @@
+Q1 :
+    -1: Les trois input sont rentrés, ajout d'identifiant pour plus tard
+    -2: Subdivision avec div preventive
+Q2
+    -1: utilisation des classes predéfinies
+    -2:Strategie : utiliser l'échelle vw et non px pour la taille des images pour que le rendu soit jolie sur toutes les taille d'écrant
+Q3
+    - Ajout du choix de l'ordinateur
+    - il manque la fonction qui definie qui gagne : traiter toutes les combinaisons (trop long : pas le temps)
+    - ajout des fonction pour l'aide et l'egalite ainsi que des compteur de scores et de tour 
+Q4
+

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP2-Constructor-and-Destructor\lab02-constructors-and-destructors\src\canvas.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP2-Constructor-and-Destructor\lab02-constructors-and-destructors\src\color.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Roman\Documents\polytech\info\C++\APP4-POO\TP2-Constructor-and-Destructor\lab02-constructors-and-destructors\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E514AAD9-9825-3FAD-ABB4-B3323C0C0513}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

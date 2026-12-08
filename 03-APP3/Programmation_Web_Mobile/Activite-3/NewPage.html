@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Color Change</title>
+        <script src="code.js"></script>
+    </head>
+    <body>
+        <h1 id="title">Color Change </h1>
+        <div id="entry1">
+            <!--<button onclick="gestionclic();">Click!</button>--> 
+            <button onclick="change_police();">Format</button><br><br>
+                <p id="test"> Choose the color : <span id="red" onmouseover = "make_it('red');">RED</span> 
+                or may be <span id="blue"  onmouseover = "make_it('blue');">BLUE</span> !
+                </p>
+            <img src="logo_pops.png" id="img" ><br>
+            <!--
+            <button onclick="change_img('rouge');" alt="Logo1" width="200">Rouge</button> 
+            <button onclick="change_img('bleu');" alt="Logo2" width="200">Bleu</button> 
+            -->
+        </div>
+    </body>
+</html>
+
+<!--Remarque : 
+onclick est ce que l'on appelle un événement.
+Quand cet événement survient, le navigateur exécute le code JavaScript donné après le =. 
+Il existe de nombreux autres événements comme :
+ - onmouseover (quand le curseur de la souris est positionné sur l'élément HTML)
+ - oumouseout (quand le curseur quitte un élément)
+ - onkeydown (lors de l'appui sur une touche)
+ - onload (quand le navigateur a fini de charger la page HTML)
+ - onmousedown (quand l'utilisateur appuie sur un bouton de la souris)
+etc-->

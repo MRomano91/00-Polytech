@@ -1,0 +1,19 @@
+Start testing: Nov 20 09:41 Paris, Madrid
+----------------------------------------------------------
+Unable to find executable: C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build/Debug/tests.exe
+1/1 Testing: drawing
+1/1 Test: drawing
+Command: ""
+Directory: C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP4-Copy-et-deplacement/lab04-copy-and-move/build
+"drawing" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"drawing" end time: Nov 20 09:41 Paris, Madrid
+"drawing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 20 09:41 Paris, Madrid

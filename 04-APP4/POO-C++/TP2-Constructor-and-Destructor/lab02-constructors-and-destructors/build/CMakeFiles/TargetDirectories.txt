@@ -1,0 +1,6 @@
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/drawing.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/demo.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/tests.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/ZERO_CHECK.dir

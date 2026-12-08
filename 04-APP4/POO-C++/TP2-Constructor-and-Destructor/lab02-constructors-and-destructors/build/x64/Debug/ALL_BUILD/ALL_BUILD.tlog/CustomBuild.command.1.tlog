@@ -1,0 +1,10 @@
+^C:\USERS\ROMAN\DOCUMENTS\POLYTECH\INFO\C++\APP4-POO\TP2-CONSTRUCTOR-AND-DESTRUCTOR\LAB02-CONSTRUCTORS-AND-DESTRUCTORS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors -BC:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build --check-stamp-file C:/Users/Roman/Documents/polytech/info/C++/APP4-POO/TP2-Constructor-and-Destructor/lab02-constructors-and-destructors/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
