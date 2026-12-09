@@ -45,3 +45,5 @@
 
 # Folders & fichiers de projet
 *_group*/
+.vscode/
+*jordan*/
