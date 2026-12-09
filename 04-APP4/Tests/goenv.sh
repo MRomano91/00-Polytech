@@ -26,7 +26,7 @@ nix develop
 #        ```
 
 #        ```sh
-#        e-acsl-gcc fichier-a-terster.c
+#        e-acsl-gcc fichier-a-terster.c --rte='all'
 #        ```
 
 #        # Analyse de valeurs (EVA) : détecte les erreurs d'exécution possibles
