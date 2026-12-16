@@ -17,6 +17,7 @@
 
 ## Images
 *.png
+!04-APP4/Reseau/TP1/img/**.png
 *.jpg
 *.jpeg
 *.gif
