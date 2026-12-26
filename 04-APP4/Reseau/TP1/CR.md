@@ -1,14 +1,14 @@
 # Compte rendu de TP : TP1 Architechture Réseau APP4 IIM
 
 ## Partie 1. Découverte : un premier réseau Peer-to-Peer
-### Tache 1 : 
+### Tâche 1 : 
 **Consigne :** Placer deux postes PC-PT : `PC0` && `PC1`
 
 **Résultat :**
 
 ![alt text](img/Tache1.1.png)
 
-### Tache 2 : 
+### Tâche 2 : 
 **Consigne :** Reliez les deux postes avec un câble droit (Copper Straight-Through), en choisissant l’interface FastEthernet sur chaque poste
 
 **Résultat :**
@@ -25,7 +25,7 @@ eux ? Justifiez.
 
 **Justification :** Un cable droit relie chaque broche a la meme broche de l'autre coté (1-1, 2-2, ... ). Entre deux PC, l'émission (1-2) d'un PC arrive donc sur les broches (1-2) de l'autre PC, qui sont aussi des broches d'émission. Les deux machines émettent sur la meme paire, donc personne n'écoute : aucun signal n'est reçu.
 
-### Tache 3 :
+### Tâche 3 :
 **Consigne :** Remplacez le câble droit par un câble croisé (Copper Cross-Over ).
 
 **Résultat :**
@@ -54,7 +54,7 @@ savoir choisir soi-même le bon câble plutôt que de toujours utiliser ce mode 
 **Réponse :** C'est un bon moyen d'apprendre et de retenir les bonnes pratiques, car dans la vie réelles ce serait à nous de faire le choix du matériel, il n'y a pas de *"mode auto"* en physique.
 
 ## Partie 2. Les composants d’un réseau
-### Tache 3 : 
+### Tâche 3 : 
 **Consigne :** Dans la boîte à composants (End Devices), glissez-déposez les équipements suivants dans l’espace de travail : une tablette (TabletPC-PT), un assistant personnel (PDA-PT), un ordinateur portable (Laptop-PT) , un PC (PC-PT) et une imprimante (Printer-PT).
 
 **Résultat :** 
@@ -175,3 +175,141 @@ Donc le nombre maximum d'hôtes est : $256 − 2 = 254$, soit de `192.168.1.1` �
 ![alt text](img/Tache3.10.png)
 
 ## Partie 4. Étude de cas : une plateforme de jeu vidéo en réseau
+### Tâche 11 :
+**Consigne :** Créez le réseau de la Figure 2 : trois stations reliées à un Hub-PT, avec des câbles droits en cuivre.
+
+**Résultat :** 
+
+![alt text](img/Tache4.11.png)
+
+### Tâche 12 :
+**Consigne :** Configurez chaque poste avec l’adresse IP et le masque indiqués sur la Figure 2 (config →
+Interface → FastEthernet)
+
+**Résultat :** 
+
+![alt text](img/Tache4.12.png)
+
+### Tâche 13 :
+**Consigne :** À l’aide de l’outil PDU simple (couche 3, ICMP/Ping), testez la transmission d’un message
+de Station A vers Station B. **(a)** Suivez le processus dans le panneau de simulation (bas-droite). Que se passe-t-il ? **(b)** Localisez le problème en inspectant chaque événement et chaque couche concernée. Corrigez-le, puis testez à nouveau.
+
+**Résultat :** 
+
+![alt text](img/Tache4.13.1.png)
+![alt text](img/Tache4.13.21.png)
+![alt text](img/Tache4.13.3.png)
+![alt text](img/Tache4.13.4.png)
+![alt text](img/Tache4.13.5.png)
+![alt text](img/Tache4.13.6.png)
+![alt text](img/Tache4.13.7.png)
+
+**(a)** Le ping part de la station A et arrive au hub. Celui-ci ne fait aucun tri : il le retransmet sur tous ses autres ports. La station B reçoit donc la requête, et le serveur aussi. B répond alors par un Echo Reply, que le hub renvoie à son tour vers la station A, et là encore le serveur en reçoit une copie.
+
+**(b)** Le ping entre les deux PC réussit, ce qui prouve que la communication entre A et B fonctionne. Le problème est que le serveur reçoit lui aussi une copie de chaque trame alors qu'elles ne lui sont pas destinées, car le hub rediffuse tout ce qu'il reçoit à tous les équipements connectés.
+
+### Question 12 :
+**Consigne :** Quelle était la cause du problème rencontré à la tâche précédente ? À quelle couche du modèle OSI se situe-t-elle ?
+
+**Réponse :** Le ping entre les deux stations ne pose pas de problème en soi, puisqu'elles sont sur le même réseau local (192.168.1.0/24). Le souci est que le serveur reçoit aussi les trames, alors qu'elles ne lui sont pas adressées. Cela vient du hub, un équipement de couche 1 (physique) du modèle OSI. Il se contente de répéter les signaux électriques sur tous ses ports sans lire les adresses MAC ni IP. Le serveur rejette ensuite la trame en couche 2, car la MAC destination n'est pas la sienne.
+
+
+### Tâche 14 :
+**Consigne :** Simulez les messages de mise à jour du jeu à l’aide d’une PDU complexe envoyée par tous les clients vers le serveur, et du serveur vers tous les clients : application Ping, fréquence 1 seconde.
+Que se passe-t-il ? Capturez et commentez.
+
+**Résultat :** 
+
+![alt text](img/Tache4.14.png)
+
+**Commentaires :** On remarque que les trame qui partent en même temps entrent en collision (prévisible), puis sont perdus. On observe 3 échecs de communication : 
+- entre les 2 stations et le serveur
+- du serveur vers la station B. 
+Le ping du serveur vers la station A réussit, car il est parti en différé (après les autres), le serveur est donc seul à émettre à ce moment là.
+
+
+### Tâche 15 :
+**Consigne :** Remplacez le Hub par un Switch 2960. Refaites la même simulation.
+
+**Résultat :** 
+
+![alt text](img/Tache4.15.png)
+
+**Commentaires :** Auccun conflicts, tout fonctionne coretement.
+
+### Qestion 13 :
+**Consigne :** Expliquez la différence de comportement des réseaux en vous appuyant sur le fonctionnement interne de chaque équipement.
+
+**Réponse :** Le hub est un équipement de couche 1, ce qui signifie qu'il ne lit aucune adresse et se contente de répéter le signal électrique reçu sur tous ses autres ports. Le switch, lui, travaille en couche 2 : il lit l'adresse MAC source de chaque trame pour remplir sa table MAC, puis lit la MAC destination pour envoyer la trame uniquement sur le port concerné, en la mettant en mémoire tampon si besoin. Avec le hub, le serveur reçoit donc tout le trafic et les renvois simultanément, ce qui provoque des collisions, alors qu'avec le switch chaque port est une liaison dédiée, évitant ainsi les collisions et le trafic inutile.
+
+### Tâche 16 :
+**Consigne :** Recréer le réseau du schéma
+
+**Résultat :** 
+
+![alt text](img/Tache4.16.png)
+
+### Tâche 17 :
+**Consigne :** Tester la fonctionnalité du réseau
+
+**Résultat :** 
+
+![alt text](img/Tache4.17.png)
+
+### Tâche 18 :
+**Consigne :** Envoyez une PDU de diffusion en utilisant l’adresse 255.255.255.255 depuis n’importe quel
+client.
+
+**Résultat :** 
+
+![alt text](img/Tache4.18.png)
+
+### Question 14 :
+**Consigne :** Qu’est-ce qu’une adresse de diffusion (broadcast) ? Quels équipements de votre réseau reçoivent ce message, et pourquoi ?
+
+**Réponse :** Une adresse de diffusion (broadcast) désigne tous les équipements d'un même réseau à la fois. Dans ce réseau, les 4 PC et le serveur la reçoivent, et les trois switchs la retransmettent, car ils inondent toute trame de broadcast sur tous leurs ports (sauf celui d'entrée). Cela vient du fait qu'il n'y a ni routeur ni VLAN : l'ensemble forme un seul domaine de diffusion.
+
+### Tâche 19 :
+**Consigne :** Divisez votre réseau en trois sous-réseaux distincts en ré-attribuant les adresses IP des postes selon le plan d’adressage ci-dessous (topologie inchangée)
+
+**Réseau :** 
+
+![alt text](img/Tache4.19.1.png)
+
+**Tests :**
+
+![alt text](img/Tache4.19.2.png)
+
+### Question 15 :
+**Consigne :** Combien de bits ont été empruntés à la partie « hôte » de l’adresse pour créer ces sous-réseaux de /26 ? Combien d’hôtes utilisables chaque sous-réseau offre-t-il, et pourquoi ce nombre est-il inférieur à 26 ?
+
+**Calcul :**
+1. **Masque de départ** : le réseau 192.168.1.0 est en /24, soit 24 bits réseau et 8 bits hôte.
+2. **Bits empruntés** : 26 − 24 = **2 bits**, pris sur la partie hôte.
+3. **Sous-réseaux possibles** : 2² = **4** sous-réseaux, dont 3 utilisés dans le TP.
+4. **Bits hôte restants** : 32 − 26 = **6 bits**.
+5. **Adresses par sous-réseau** : 2⁶ = **64** adresses.
+6. **Hôtes utilisables** : 64 − 2 = **62** hôtes, car on retire l'adresse réseau (.0) et l'adresse de diffusion (.63).
+7. **Vérification du masque** : 11000000 en binaire donne 128 + 64 = 192, soit 255.255.255.192.
+
+**Réponses**
+Pour passer de /24 à /26, on emprunte **2 bits** à la partie hôte, ce qui donne 4 sous-réseaux possibles et laisse 6 bits hôte. Chaque sous-réseau offre donc **62 hôtes utilisables** : on perd 2 adresses sur les 64 (la première pour le réseau, la dernière pour la diffusion), et on ne peut les attribuer à aucun équipement.
+
+### Question 16 :
+**Consigne :** La connectivité entre les postes de sous-réseaux différents fonctionne-t-elle toujours à ce stade (avec un simple switch au centre) ? Justifiez par le rôle des couches 2 et 3.
+
+**Réponse :** Non, les postes de sous-réseaux différents ne peuvent plus communiquer entre eux (Cf *Tache 19*). Un switch travaille en couche 2 : il communique les trames selon les adresses MAC et ignore les adresses IP. Il ne sait donc pas envoyer un paquet d'un sous-réseau IP vers un autre. Avant l'envoie, un poste compare l'IP de destination à son propre masque en couche 3 : si c'est hors de la plage de son sous-réseau il doit passer par une passerelle, et comme il n'y en a pas le ping échoue.
+
+### Tâche 20 :
+**Consigne :** Remplacez le switch central par un routeur. Attribuez une adresse à chacune de ses interfaces (une par sous-réseau connecté), sans oublier de cocher « on » pour activer chaque interface.
+
+**Résultat :** 
+
+![alt text](img/Tache4.20.png)
+
+### Tâche 21:
+**Consigne :** Créez les entrées de passerelle par défaut nécessaires sur chaque ordinateur (config → Settings) en utilisant l’adresse de l’interface du routeur correspondante.
+
+**Résultat :**
+
+![alt text](img/Tache4.21.png)
